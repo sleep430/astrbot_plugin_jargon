@@ -40,7 +40,7 @@ BUFFER_MAX = 200  # 每个会话最多缓存的消息条数
     "astrbot_plugin_jargon",
     "月咏小眠&睡觉",
     "群黑话自动学习系统：提取-对照推断-机械匹配注入（思路移植自 MaiBot）",
-    "v1.0.0",
+    "v1.1.0",
     "https://github.com/Mai-with-u/MaiBot",
 )
 class JargonPlugin(Star):
@@ -331,7 +331,7 @@ class JargonPlugin(Star):
             yield event.plain_result("黑话黑名单是空的。")
             return
         yield event.plain_result(
-            "黑话黑名单（这些群不学习）：" + ", ".join(sorted(self.blacklist))
+            f"黑话黑名单（这些群不学习）：" + ", ".join(sorted(self.blacklist))
         )
 
     # ---------- WebUI API ----------
